@@ -1,0 +1,387 @@
+/**
+ * RE:COLOR 온라인 전시 데이터
+ * - 모든 텍스트와 이미지는 발표 PDF에서 추출·정리한 자료입니다.
+ * - 어르신의 실명 및 개인정보는 포함하지 않습니다.
+ * - 최종 메이킹 필름은 makingFilm.localVideo에 지정된 로컬 MP4를 사용합니다.
+ */
+
+window.RECOLOR_DATA = {
+  // 8. MAKING FILM 설정 (로컬 MP4, 필요 시 YouTube로 변경)
+  makingFilm: {
+    localVideo: "P-실무 프로젝트.mp4", // index.html과 같은 폴더에 있는 최종 영상
+    poster: "assets/images/spaces/rooftop-after-02.jpg",
+    youtubeId: "", // 추후 유튜브로 변경할 경우 localVideo를 비우고 영상 ID 입력
+    title: "RE:COLOR 메이킹 필름",
+    caption: "시공과 변화의 기록",
+  },
+
+  // 5. FURNITURE LIST (PDF p.5~6 선정 가구 및 소품 18종)
+  furniture: [
+    {
+      num: "01",
+      category: "entrance",
+      zone: "현관",
+      name: "현관 발판 타일",
+      image: "assets/images/furniture/01-entrance-tile.png",
+      desc: "기존에 현관이 없는 공간에 발판 타일을 설치하여 외부와 실내를 구분하고 간이 현관 기능을 마련",
+    },
+    {
+      num: "02",
+      category: "entrance",
+      zone: "현관",
+      name: "현관 신발장",
+      image: "assets/images/furniture/02-entrance-cabinet.png",
+      desc: "야외 사용이 가능한 목재 신발장을 배치하여 신발 수납 기능을 확보하고 간이 현관 공간을 조성",
+    },
+    {
+      num: "03",
+      category: "kitchen",
+      zone: "주방",
+      name: "주방 수납장",
+      image: "assets/images/furniture/03-kitchen-cabinet.png",
+      desc: "전자레인지와 밥솥, 주방용품을 한곳에 정리하여 부족한 주방 수납공간을 보완",
+    },
+    {
+      num: "04",
+      category: "kitchen",
+      zone: "주방",
+      name: "주방 벽 타일",
+      image: "assets/images/furniture/04-kitchen-tile.png",
+      desc: "주방 벽면에 타일을 부착하여 오염을 방지하고 깔끔한 주방 환경을 유지",
+    },
+    {
+      num: "05",
+      category: "rooftop",
+      zone: "옥상",
+      name: "야외 텃밭",
+      image: "assets/images/furniture/05-rooftop-planter.png",
+      desc: "기존 텃밭과 연계한 추가 텃밭을 마련하여 원예 활동의 범위를 넓히고 취미생활을 지속할 수 있도록 계획",
+    },
+    {
+      num: "06",
+      category: "rooftop",
+      zone: "옥상",
+      name: "야외 수납장",
+      image: "assets/images/furniture/06-rooftop-storage.png",
+      desc: "원예용품을 전용 수납장에 보관하여 야외 활동에 필요한 물품을 체계적으로 정리",
+    },
+    {
+      num: "07",
+      category: "rooftop",
+      zone: "옥상",
+      name: "야외 캠핑용 의자 및 테이블",
+      image: "assets/images/furniture/07-camping-table.png",
+      desc: "방수 기능과 접이식 구조를 갖춘 캠핑 가구를 배치하여 설치와 보관이 편리하고 야외에서도 편안한 휴식 가능",
+    },
+    {
+      num: "08",
+      category: "rooftop",
+      zone: "옥상",
+      name: "야외 태양열 알전구",
+      image: "assets/images/furniture/08-solar-lights.jpg",
+      desc: "별도의 전원 연결 없이 태양광으로 작동하는 알전구를 설치하여 옥상에 은은하고 아늑한 분위기 연출",
+    },
+    {
+      num: "09",
+      category: "living",
+      zone: "거실·침실",
+      name: "거실 수납형 침대",
+      image: "assets/images/furniture/09-storage-bed.png",
+      desc: "어르신의 체형에 적합한 크기의 수납형 침대를 배치하여 기존 바닥 수면 환경을 개선하고 수납 효율 향상",
+    },
+    {
+      num: "10",
+      category: "living",
+      zone: "거실·침실",
+      name: "거실 테이블",
+      image: "assets/images/furniture/10-living-table.png",
+      desc: "기존 좌식 생활에서 벗어나 영어 공부와 식사를 함께 할 수 있는 입식 생활공간 마련",
+    },
+    {
+      num: "11",
+      category: "living",
+      zone: "거실·침실",
+      name: "거실 의자",
+      image: "assets/images/furniture/11-living-chair.png",
+      desc: "테이블과 조화를 이루는 색상의 의자를 배치하여 통일감 있는 입식 공간 연출",
+    },
+    {
+      num: "12",
+      category: "living",
+      zone: "거실·침실",
+      name: "거실 티비장",
+      image: "assets/images/furniture/12-tv-stand.png",
+      desc: "TV장을 별도로 배치하여 TV 주변 물품을 정리하고 거실 공간의 수납 및 활용도 향상",
+    },
+    {
+      num: "13",
+      category: "living",
+      zone: "거실·침실",
+      name: "거실 간이 벽선반",
+      image: "assets/images/furniture/13-wall-shelf.png",
+      desc: "벽면에 소품 걸이를 설치하여 가벼운 스카프와 모자 등을 편리하게 보관하고 벽면을 감각적으로 활용",
+    },
+    {
+      num: "14",
+      category: "living",
+      zone: "거실·침실",
+      name: "거실 반커튼",
+      image: "assets/images/furniture/14-green-curtain.png",
+      desc: "기존의 긴 검은 커튼을 창문 크기에 맞는 그린 컬러의 반커튼으로 교체하여 선호하는 색상을 반영하고 산뜻한 분위기 연출",
+    },
+    {
+      num: "15",
+      category: "living",
+      zone: "거실·침실",
+      name: "거실 서랍장",
+      image: "assets/images/furniture/15-drawer-chest.png",
+      desc: "기존의 작은 협탁을 서랍형 수납장으로 교체하여 협소한 공간의 활용도를 높이고 생활용품 수납공간 확보",
+    },
+    {
+      num: "16",
+      category: "living",
+      zone: "거실·침실",
+      name: "거실 포인트 조명",
+      image: "assets/images/furniture/16-point-lamp.png",
+      desc: "거실에 포인트 조명을 설치하여 은은한 빛으로 공간에 따뜻한 분위기를 더하고 아늑한 휴식 환경 연출",
+    },
+    {
+      num: "17",
+      category: "living",
+      zone: "거실·침실",
+      name: "거실 조립형 행거 옷장",
+      image: "assets/images/furniture/17-hanger-wardrobe.png",
+      desc: "좁은 공간에도 효율적으로 설치할 수 있는 조립형 행거를 활용하여 의류를 깔끔하게 정리하고 수납공간 확보",
+    },
+    {
+      num: "18",
+      category: "bath",
+      zone: "화장실",
+      name: "화장실 환풍구 방충망",
+      image: "assets/images/furniture/18-bathroom-screen.png",
+      desc: "환풍구에 방충망을 설치하여 외부 벌레의 유입을 차단하고 쾌적한 화장실 환경 유지",
+    },
+  ],
+
+  // 7. BEFORE & AFTER (PDF p.8~17 실제 촬영 사진)
+  // mode: "slider" (유사 촬영 구도 좌우 비교 슬라이더) | "side" (촬영 구도가 달라 나란히 배치)
+  spaces: [
+    {
+      id: "entrance",
+      name: "현관",
+      en: "ENTRANCE",
+      summary: "외부와 실내의 경계가 없던 출입구에 발판 타일과 야외용 목재 신발장을 배치해 따뜻한 간이 현관을 조성했습니다.",
+      pairs: [
+        {
+          mode: "slider",
+          title: "외부 측면 구도",
+          caption: "노출된 신발과 협소하던 입구가 목재 신발장과 타일 매트로 단정하게 정돈되었습니다.",
+          before: "assets/images/spaces/entrance-before-01.jpg",
+          after: "assets/images/spaces/entrance-after-01.jpg",
+          beforeAlt: "개선 전 옥탑방 현관 외부 측면",
+          afterAlt: "개선 후 목재 신발장과 발판 타일이 설치된 옥탑방 현관 외부 측면",
+        },
+        {
+          mode: "slider",
+          title: "출입구 정면 구도",
+          caption: "현관문 앞 발판 타일이 실내외를 자연스럽게 구분하며 야간에도 은은한 조명이 출입구를 비춥니다.",
+          before: "assets/images/spaces/entrance-before-02.jpg",
+          after: "assets/images/spaces/entrance-after-02.jpg",
+          beforeAlt: "개선 전 옥탑방 출입구 정면",
+          afterAlt: "개선 후 발판 타일과 신발장이 놓인 출입구 정면",
+        },
+      ],
+    },
+    {
+      id: "kitchen",
+      name: "주방",
+      en: "KITCHEN",
+      summary: "오염에 취약했던 벽면을 타일로 마감하고, 수납장을 더해 소형 가전과 조리 도구를 한눈에 정리했습니다.",
+      pairs: [
+        {
+          mode: "slider",
+          title: "싱크대 · 조리대 정면",
+          caption: "깨끗한 화이트 벽 타일을 시공해 오염을 방지하고 한층 밝은 조리 환경을 완성했습니다.",
+          before: "assets/images/spaces/kitchen-before-01.jpg",
+          after: "assets/images/spaces/kitchen-after-01.jpg",
+          beforeAlt: "개선 전 주방 싱크대와 가스레인지",
+          afterAlt: "개선 후 화이트 벽 타일이 시공된 주방 싱크대와 가스레인지",
+        },
+        {
+          mode: "slider",
+          title: "냉장고 · 수납 코너",
+          caption: "불안정하게 쌓여 있던 전자레인지와 밥솥을 전용 수납장에 배치해 공간 활용도를 높였습니다.",
+          before: "assets/images/spaces/kitchen-before-02.jpg",
+          after: "assets/images/spaces/kitchen-after-02.jpg",
+          beforeAlt: "개선 전 주방 냉장고 옆 협소한 가전 수납 공간",
+          afterAlt: "개선 후 전용 수납장이 배치된 주방 코너",
+        },
+      ],
+    },
+    {
+      id: "living",
+      name: "거실",
+      en: "LIVING ROOM",
+      summary: "어르신의 취향과 입식 생활 패턴을 반영해 수납·학습·휴식이 조화를 이루는 아늑한 생활공간으로 재구성했습니다.",
+      pairs: [
+        {
+          mode: "slider",
+          title: "출입문 사이 TV 벽면",
+          caption: "복잡했던 이동식 행거 자리를 우드 TV장과 라탄 간이 벽선반으로 바꾸어 시선을 정돈했습니다.",
+          before: "assets/images/spaces/living-before-01.jpg",
+          after: "assets/images/spaces/living-after-01.jpg",
+          beforeAlt: "개선 전 두 방문 사이에 옷이 가득 걸린 행거",
+          afterAlt: "개선 후 우드 TV장과 벽선반이 설치된 거실 벽면",
+        },
+        {
+          mode: "slider",
+          title: "소파 · 휴식 코너",
+          caption: "쌓여 있던 짐을 조립형 행거 옷장으로 정리하고, 컬러 쿠션과 조명으로 따뜻한 휴식처를 만들었습니다.",
+          before: "assets/images/spaces/living-before-02.jpg",
+          after: "assets/images/spaces/living-after-02.jpg",
+          beforeAlt: "개선 전 짐이 쌓인 소파 주변",
+          afterAlt: "개선 후 쿠션과 알전구, 행거 옷장으로 정돈된 소파 코너",
+        },
+        {
+          mode: "slider",
+          title: "창가 · 수납 코너",
+          caption: "긴 검은 커튼 대신 산뜻한 그린 컬러의 반커튼을 달고, 3단 원목 서랍장과 포인트 조명을 더했습니다.",
+          before: "assets/images/spaces/living-before-03.jpg",
+          after: "assets/images/spaces/living-after-03.jpg",
+          beforeAlt: "개선 전 검은 긴 커튼과 어수선한 창가 의자",
+          afterAlt: "개선 후 그린 반커튼과 서랍장, 포인트 조명이 놓인 창가",
+        },
+        {
+          mode: "side",
+          title: "입식 학습·식사 구역 (촬영 구도 상이)",
+          caption: "기존의 좌식 위주 배치를 촬영한 사진과, 개선 후 다목적 테이블·의자·조립형 행거를 배치한 구도가 달라 나란히 비교합니다.",
+          before: "assets/images/spaces/living-before-04.jpg",
+          after: "assets/images/spaces/living-after-04.jpg",
+          beforeAlt: "개선 전 거실 바닥 중심 좌식 생활 공간",
+          afterAlt: "개선 후 다목적 테이블과 조립형 행거가 놓인 입식 생활 공간",
+        },
+      ],
+    },
+    {
+      id: "rooftop",
+      name: "옥상",
+      en: "ROOFTOP",
+      summary: "노을이 스며드는 옥상 공간에 접이식 캠핑 가구, 원예 수납장, 태양열 알전구를 더해 여유로운 야외 휴식처로 바꾸었습니다.",
+      pairs: [
+        {
+          mode: "slider",
+          title: "옥상 측면 전망",
+          caption: "건조대와 짐이 놓여 있던 공간이 캠핑 의자, 목재 테이블, 태양열 알전구가 어우러진 휴식 공간으로 탈바꿈했습니다.",
+          before: "assets/images/spaces/rooftop-before-01.jpg",
+          after: "assets/images/spaces/rooftop-after-01.jpg",
+          beforeAlt: "개선 전 건조대가 놓인 옥상 통로",
+          afterAlt: "개선 후 캠핑 가구와 태양열 알전구가 놓인 노을 지는 옥상",
+        },
+        {
+          mode: "side",
+          title: "옥상 휴식·캠핑 존 (촬영 구도 상이)",
+          caption: "개선 전 원경 사진과 개선 후 캠핑 테이블 중심의 근경 사진 구도가 달라 나란히 배치했습니다.",
+          before: "assets/images/spaces/rooftop-before-02.jpg",
+          after: "assets/images/spaces/rooftop-after-02.jpg",
+          beforeAlt: "개선 전 옥상 전체 원경",
+          afterAlt: "개선 후 캠핑 테이블과 의자, 목재 수납장이 배치된 옥상 휴식 존",
+        },
+      ],
+    },
+  ],
+
+  // 3.5. OUR JOURNEY — 함께 만들어가는 변화 (5x2 컴팩트 사진·영상 갤러리, 작업 흐름에 따른 배치)
+  // 원본 파일(behind/*.mp4, *.jpg)은 수정·삭제하지 않았습니다.
+  // 개인정보 보호:
+  //   - KakaoTalk_20261217_191600431.jpg는 도로명 주소판 노출로 제외하고 _01.jpg를 사용했습니다.
+  //   - KakaoTalk_20261215_162508143_01.jpg는 웹 사본(making-unload-01.jpg)에서 차량 번호판을 모자이크 처리했습니다.
+  //   - KakaoTalk_20261215_162508143_08.jpg는 어르신의 모습이 일부 포함되어 공개 여부 확인 전까지 보류했습니다.
+  journeyMedia: [
+    {
+      type: "photo",
+      src: "assets/images/journey/making-truck-boxes.jpg",
+      alt: "트럭 내부 포장 가구",
+    },
+    {
+      type: "photo",
+      src: "assets/images/journey/making-unload-01.jpg",
+      alt: "가구 하차 작업",
+    },
+    {
+      type: "photo",
+      src: "assets/images/journey/making-alley-carry.jpg",
+      alt: "골목 원목 선반 운반",
+    },
+    {
+      type: "video",
+      src: "behind/KakaoTalk_20261209_191443413.mp4",
+      alt: "옥상 텃밭 프레임 조립 영상",
+      duration: "00:30",
+      defaultRate: 4,
+      defaultMuted: true,
+      kind: "process",
+      lazy: false,
+    },
+    {
+      type: "video",
+      src: "behind/KakaoTalk_20261209_191444848.mp4",
+      alt: "원목 가구 패널 체결 영상",
+      duration: "00:14",
+      defaultRate: 4,
+      defaultMuted: true,
+      kind: "process",
+      lazy: false,
+    },
+    {
+      type: "video",
+      src: "behind/KakaoTalk_20261209_191454065.mp4",
+      withheld: true, // 운송장 개인정보가 가려진 웹용 사본을 준비한 뒤 false로 변경
+      alt: "택배 도착 및 가구 조립 영상",
+      duration: "00:46",
+      defaultRate: 4,
+      defaultMuted: true,
+      kind: "process",
+      lazy: false,
+    },
+    {
+      type: "video",
+      src: "behind/KakaoTalk_20261209_191455565.mp4",
+      alt: "옥상 텃밭 제작 영상",
+      duration: "00:20",
+      defaultRate: 4,
+      defaultMuted: true,
+      kind: "process",
+      lazy: false,
+    },
+    {
+      type: "video",
+      src: "behind/KakaoTalk_20261209_191457795.mp4",
+      alt: "주방 수납장 배치 및 전선 정리 영상",
+      duration: "00:07",
+      defaultRate: 4,
+      defaultMuted: true,
+      kind: "process",
+      lazy: false,
+    },
+    {
+      type: "photo",
+      src: "assets/images/journey/making-bed-assembly.jpg",
+      alt: "수납형 침대 프레임 조립",
+    },
+    {
+      type: "video",
+      src: "behind/KakaoTalk_20261215_162423746.mp4",
+      alt: "현장 기록 원본 영상",
+      duration: "15:52",
+      defaultRate: 4,
+      defaultMuted: true,
+      kind: "process",
+      lazy: true,
+    },
+    {
+      type: "photo",
+      src: "assets/images/journey/coloring-window-corner.jpg",
+      alt: "창가 서랍장 및 조명 배치",
+    },
+  ],
+};

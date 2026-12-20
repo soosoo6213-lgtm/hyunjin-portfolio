@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RE:COLOR — 다시, 나의 색을 채우다</title>
+  <meta name="description" content="어르신의 옥탑방에 직접 방문하여 수납과 생활환경을 개선하고, 어르신만의 취향과 개성을 담아드린 주거환경 개선 봉사 프로젝트 온라인 전시" />
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="ambient-watercolors" aria-hidden="true">
+    <div class="wc-layer wc-hero-a" data-wc data-speed="0.16" data-scale-start="0.96" data-scale-end="1.45" data-rot-start="-8" data-rot-end="6"></div>
+    <div class="wc-layer wc-hero-b" data-wc data-speed="-0.12" data-scale-start="0.92" data-scale-end="1.38" data-rot-start="12" data-rot-end="-10"></div>
+    <div class="wc-layer wc-mid-a" data-wc data-speed="0.14" data-scale-start="0.82" data-scale-end="1.32" data-rot-start="-14" data-rot-end="8"></div>
+    <div class="wc-layer wc-mid-b" data-wc data-speed="-0.10" data-scale-start="0.78" data-scale-end="1.28" data-rot-start="6" data-rot-end="-12"></div>
+    <div class="wc-layer wc-lower-a" data-wc data-speed="0.12" data-scale-start="0.84" data-scale-end="1.35" data-rot-start="-10" data-rot-end="10"></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a href="#home" class="brand" aria-label="RE:COLOR 홈으로 이동">
+      <span class="brand-text">RE:COLOR</span>
+      <span class="coral-dot coral-dot--sm" aria-hidden="true"></span>
+    </a>
+    <nav class="site-nav" id="siteNav" aria-label="전시 섹션 이동">
+      <a href="#home" class="nav-link active">HOME</a>
+      <a href="#client" class="nav-link">CLIENT</a>
+      <a href="#concept" class="nav-link">CONCEPT</a>
+      <a href="#journey" class="nav-link">OUR JOURNEY</a>
+      <a href="#requirements" class="nav-link">REQUIREMENTS</a>
+      <a href="#furniture" class="nav-link">FURNITURE</a>
+      <a href="#plan" class="nav-link">PLAN</a>
+      <a href="#spaces" class="nav-link">BEFORE &amp; AFTER</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="siteNav">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <aside class="section-rail" aria-label="전시 위치 표시">
+    <a href="#home" class="rail-dot active" data-label="HOME"><span class="sr-only">HOME</span></a>
+    <a href="#client" class="rail-dot" data-label="CLIENT"><span class="sr-only">CLIENT</span></a>
+    <a href="#concept" class="rail-dot" data-label="CONCEPT"><span class="sr-only">CONCEPT</span></a>
+    <a href="#journey" class="rail-dot" data-label="OUR JOURNEY"><span class="sr-only">OUR JOURNEY</span></a>
+    <a href="#requirements" class="rail-dot" data-label="REQUIREMENTS"><span class="sr-only">REQUIREMENTS</span></a>
+    <a href="#furniture" class="rail-dot" data-label="FURNITURE"><span class="sr-only">FURNITURE</span></a>
+    <a href="#plan" class="rail-dot" data-label="PLAN"><span class="sr-only">PLAN</span></a>
+    <a href="#spaces" class="rail-dot" data-label="BEFORE & AFTER"><span class="sr-only">BEFORE &amp; AFTER</span></a>
+  </aside>
+
+  <main>
+    <!-- 0. INTRO BUSINESS CARD -->
+    <section id="intro-card" class="intro-card-section">
+      <div class="bcard-scene">
+        <div class="bcard" id="bcard" role="button" tabindex="0" aria-label="명함 뒤집기">
+          <!-- 앞면 -->
+          <div class="bcard-face bcard-front">
+            <div class="bcard-lines" aria-hidden="true">
+              <span class="bl-top"></span>
+              <span class="bl-left"></span>
+              <span class="bl-bottom"></span>
+              <span class="bl-right"></span>
+              <span class="bl-box-tr"></span>
+              <span class="bl-box-bl"></span>
+            </div>
+            <div class="bcard-nameplate">SONG HYUNJIN</div>
+            <div class="bcard-front-bottom">
+              <p class="bcard-slogan">Space Beyond Form.</p>
+              <span class="bcard-flip-hint">FLIP ↻</span>
+            </div>
+          </div>
+
+          <!-- 뒷면 -->
+          <div class="bcard-face bcard-back">
+            <div class="bcard-lines" aria-hidden="true">
+              <span class="bl-top"></span>
+              <span class="bl-left"></span>
+              <span class="bl-bottom"></span>
+              <span class="bl-right"></span>
+              <span class="bl-box-tr"></span>
+              <span class="bl-box-bl"></span>
+            </div>
+            <dl class="bcard-specs">
+              <div><dt>NAME</dt><dd>: SONG HYUNJIN (송현진)</dd></div>
+              <div><dt>UNIV</dt><dd>: GACHON UNIVERSITY</dd></div>
+              <div><dt>MAJOR</dt><dd>: DEPARTMENT OF INTERIOR ARCHITECTURE</dd></div>
+              <div><dt>TOOLS</dt><dd>: AutoCAD, SketchUp, Enscape, Photoshop</dd></div>
+              <div><dt>EMAIL</dt><dd>: soosoo6213@gachon.ac.kr</dd></div>
+            </dl>
+            <div class="bcard-back-bottom">
+              <span class="bcard-flip-hint">FLIP ↻</span>
+              <strong class="bcard-major-title">Interior Architecture</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#home" class="bcard-enter">전시 입장하기 ↓</a>
+    </section>
+
+    <section id="home" class="section hero">
+      <div class="hero-wash hero-wash--left" aria-hidden="true"></div>
+      <div class="hero-wash hero-wash--right" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="hero-eyebrow reveal">INTERIOR VOLUNTEER EXHIBITION</p>
+        <h1 class="hero-title reveal"><span>RE:COLOR</span><span class="hero-dot" aria-hidden="true"></span></h1>
+        <p class="hero-subtitle reveal">다시, 나의 색을 채우다</p>
+        <p class="hero-desc reveal">
+          어르신의 옥탑방에 직접 방문하여 수납과 생활환경을 개선하고,<br class="br-desktop" />
+          어르신만의 취향과 개성을 공간에 담아드린 주거환경 개선 봉사 프로젝트
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#client" class="btn-outline">전시 관람하기</a>
+          <a href="#spaces" class="btn-text">공간 변화 바로 보기 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <span>4조 RE:COLOR</span><span class="meta-sep" aria-hidden="true">·</span><span>옥탑방 주거환경 개선 프로젝트</span>
+      </div>
+      <a href="#client" class="scroll-cue" aria-label="아래 섹션으로 스크롤"><span class="scroll-cue-line"></span><span class="scroll-cue-text">SCROLL</span></a>
+    </section>
+
+    <section id="client" class="section client-section">
+      <div class="container">
+        <div class="section-header reveal"><span class="coral-dot" aria-hidden="true"></span><h2 class="section-title">CLIENT</h2></div>
+        <div class="client-grid">
+          <div class="client-visual reveal">
+            <div class="visual-bloom" aria-hidden="true"></div>
+            <figure class="client-frame"><img src="assets/images/client/client-illustration.jpg" alt="클라이언트 일러스트" loading="lazy" /></figure>
+            <p class="client-privacy-note"><span class="note-dot" aria-hidden="true"></span>어르신의 실명 및 개인정보는 보호를 위해 익명으로 표기했습니다.</p>
+          </div>
+          <div class="client-info">
+            <div class="client-heading reveal">
+              <p class="client-role">ROOFTOP RESIDENT</p>
+              <h3>클라이언트 어르신</h3>
+              <p class="client-lead">혼자만의 리듬으로 일상을 가꾸며, 소소한 취미와 취향이 자연스럽게 머무는 공간을 바라는 어르신의 생활 방식을 담았습니다.</p>
+            </div>
+            <div class="client-traits">
+              <article class="trait-item reveal"><span class="trait-index">01</span><div><h4>취미 중심의 일상</h4><p>영어 공부와 성경 읽기 등 자기 계발과 개인 취미 활동을 꾸준히 즐기는 생활 방식</p></div></article>
+              <article class="trait-item reveal"><span class="trait-index">02</span><div><h4>독립적인 생활 방식</h4><p>혼자 거주하며 자신의 생활 패턴에 맞춰 공간을 자유롭게 활용하는 주거 형태</p></div></article>
+              <article class="trait-item reveal"><span class="trait-index">03</span><div><h4>뚜렷한 개인 취향</h4><p>미니멀한 공간을 선호하면서도 색상과 소품을 통해 자신만의 취향을 표현하는 성향</p></div></article>
+              <article class="trait-item reveal"><span class="trait-index">04</span><div><h4>여유로운 생활 지향</h4><p>혼자만의 시간과 휴식을 중요하게 여기며, 일상 속 여유를 누릴 수 있는 환경을 선호</p></div></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="concept" class="section concept-section">
+      <div class="container">
+        <div class="section-header reveal"><span class="coral-dot" aria-hidden="true"></span><h2 class="section-title">CONCEPT</h2></div>
+        <div class="concept-grid">
+          <div class="concept-art" aria-hidden="true">
+            <div class="concept-bloom-stage" id="conceptBloom">
+              <img src="assets/images/deco/watercolor-bloom.jpg" alt="" class="concept-wc-img concept-wc-img--main" />
+              <img src="assets/images/deco/watercolor-bloom.jpg" alt="" class="concept-wc-img concept-wc-img--sub" />
+              <div class="concept-ink-ring"></div>
+            </div>
+          </div>
+          <div class="concept-copy reveal">
+            <div class="concept-title-group">
+              <p class="concept-en">RE:COLOR<span class="coral-dot coral-dot--inline" aria-hidden="true"></span></p>
+              <h3 class="concept-ko">다시, 나의 색을 채우다</h3>
+            </div>
+            <div class="concept-paragraphs">
+              <p>급하게 마련된 좁은 옥탑방은 어르신의 오랜 기억과 취향을 충분히 담아내지 못한 채, 아직 자신만의 색을 찾지 못한 공간으로 남아 있었다.</p>
+              <p>RE:COLOR는 그 공간에 어르신만의 색을 다시 채워가는 과정이다. 수납과 가구의 작은 변화에서 시작된 색은 수채화 물감이 번지듯 공간의 경계를 넘어 일상 곳곳으로 확장된다.</p>
+              <p>이를 통해 집은 단순히 머무는 곳을 넘어, 자신의 취향과 개성을 표현하고 새로운 취미와 여유를 발견하는 공간으로 변화한다.</p>
+            </div>
+            <div class="concept-palette" aria-label="공간 수채화 컬러 팔레트">
+              <span class="swatch-label">COLOR MOOD</span>
+              <div class="swatch-list">
+                <span class="swatch" style="--sw:#e94d42" title="코랄 레드"></span>
+                <span class="swatch" style="--sw:#f4a395" title="소프트 코랄"></span>
+                <span class="swatch" style="--sw:#f9c9b4" title="웜 피치"></span>
+                <span class="swatch" style="--sw:#fbe0dc" title="연분홍"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="section journey-section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header"><span class="coral-dot" aria-hidden="true"></span><h2 class="section-title">OUR JOURNEY</h2><p class="section-sub">함께 만들어가는 변화</p></div>
+          <div class="journey-pager" id="journeyPager" aria-label="갤러리 페이지 이동" hidden>
+            <button type="button" class="journey-arrow" id="journeyPrevBtn" aria-label="이전 사진 보기">‹</button>
+            <span class="journey-page-info" id="journeyPageInfo">1 / 1</span>
+            <button type="button" class="journey-arrow" id="journeyNextBtn" aria-label="다음 사진 보기">›</button>
+          </div>
+        </div>
+        <div class="journey-carousel-wrap reveal"><div class="journey-grid" id="journeyGrid" aria-live="polite"></div></div>
+      </div>
+    </section>
+    <section id="requirements" class="section requirements-section">
+      <div class="container">
+        <div class="section-header reveal"><span class="coral-dot" aria-hidden="true"></span><h2 class="section-title">REQUIREMENTS</h2><p class="section-sub">어르신의 생활 동선과 취향에서 출발한 6가지 개선 과제</p></div>
+        <div class="req-grid">
+          <article class="req-card reveal"><div class="req-top"><span class="req-num">01</span><span class="req-dot" aria-hidden="true"></span></div><h3>수납공간 개선</h3><p>오픈 행거와 수납형 침대 프레임을 활용해 부족한 수납공간 확보</p></article>
+          <article class="req-card reveal"><div class="req-top"><span class="req-num">02</span><span class="req-dot" aria-hidden="true"></span></div><h3>입식 생활환경</h3><p>좌식보다 입식 생활을 선호하며, 편안하고 실용적인 가구 구성</p></article>
+          <article class="req-card reveal"><div class="req-top"><span class="req-num">03</span><span class="req-dot" aria-hidden="true"></span></div><h3>다목적 가구 활용</h3><p>책상과 식탁을 겸할 수 있는 가구로 공간 효율성 향상</p></article>
+          <article class="req-card reveal"><div class="req-top"><span class="req-num">04</span><span class="req-dot" aria-hidden="true"></span></div><h3>주방공간 개선</h3><p>부족한 주방 수납과 사용 환경을 개선해 편리한 조리 공간 마련</p></article>
+          <article class="req-card reveal"><div class="req-top"><span class="req-num">05</span><span class="req-dot" aria-hidden="true"></span></div><h3>색채 및 소재 선호</h3><p>화이트, 그린, 레드와 우드 컬러를 활용한 밝고 개성 있는 공간</p><div class="req-swatches"><span class="mini-swatch mini-swatch--white"></span><span class="mini-swatch mini-swatch--green"></span><span class="mini-swatch mini-swatch--red"></span><span class="mini-swatch mini-swatch--wood"></span></div></article>
+          <article class="req-card reveal"><div class="req-top"><span class="req-num">06</span><span class="req-dot" aria-hidden="true"></span></div><h3>옥상공간 활용</h3><p>캠핑 분위기를 바탕으로 야외 휴식과 취미생활을 즐길 수 있는 공간 조성</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="furniture" class="section furniture-section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header"><span class="coral-dot" aria-hidden="true"></span><h2 class="section-title">FURNITURE LIST</h2><p class="section-sub">PDF에서 선정한 18가지 가구 및 소품 갤러리 · 클릭하면 크게 볼 수 있습니다</p></div>
+          <div class="filter-bar" id="furnitureFilters" role="tablist">
+            <button type="button" class="filter-btn active" data-filter="all">전체 <span>18</span></button>
+            <button type="button" class="filter-btn" data-filter="entrance">현관 <span>2</span></button>
+            <button type="button" class="filter-btn" data-filter="kitchen">주방 <span>2</span></button>
+            <button type="button" class="filter-btn" data-filter="living">거실·침실 <span>9</span></button>
+            <button type="button" class="filter-btn" data-filter="rooftop">옥상 <span>4</span></button>
+            <button type="button" class="filter-btn" data-filter="bath">화장실 <span>1</span></button>
+          </div>
+        </div>
+        <div class="furniture-grid" id="furnitureGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="plan" class="section plan-section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header"><span class="coral-dot" aria-hidden="true"></span><h2 class="section-title">PLAN COMPARISON</h2><p class="section-sub">개선 전후 평면도 비교 및 확대 보기</p></div>
+          <div class="mode-switch" role="tablist">
+            <button type="button" class="mode-btn active" id="planModeSide" data-plan-mode="side">나란히 보기</button>
+            <button type="button" class="mode-btn" id="planModeOverlay" data-plan-mode="overlay">겹쳐 비교</button>
+          </div>
+        </div>
+        <div class="plan-side-view" id="planSideView">
+          <figure class="plan-card reveal"><div class="plan-img-wrap"><img src="assets/images/plans/plan-before.png" alt="기존 평면도" loading="lazy" /><button type="button" class="plan-zoom-btn" data-zoom-plan="before">⊕ 확대</button></div><figcaption><span class="plan-tag">BEFORE</span><strong>기존 평면도</strong></figcaption></figure>
+          <figure class="plan-card plan-card--after reveal"><div class="plan-img-wrap"><img src="assets/images/plans/plan-after.png" alt="수정 후 평면도" loading="lazy" /><button type="button" class="plan-zoom-btn" data-zoom-plan="after">⊕ 확대</button></div><figcaption><span class="plan-tag plan-tag--after">AFTER</span><strong>수정 후 평면도</strong></figcaption></figure>
+        </div>
+        <div class="plan-overlay-view hidden" id="planOverlayView">
+          <div class="ba-slider ba-slider--plan" data-ba-slider>
+            <div class="ba-img ba-img--before"><img src="assets/images/plans/plan-before.png" alt="기존 평면도" /></div>
+            <div class="ba-img ba-img--after"><img src="assets/images/plans/plan-after.png" alt="수정 후 평면도" /></div>
+            <span class="ba-badge ba-badge--before">기존 평면도</span><span class="ba-badge ba-badge--after">수정 후 평면도</span>
+            <div class="ba-divider"><span class="ba-handle">‹ ›</span></div>
+            <input type="range" class="ba-range" min="0" max="100" value="50" />
+          </div>
+          <div class="plan-overlay-actions">
+            <button type="button" class="btn-outline btn-outline--sm" data-zoom-plan="after">수정 후 평면도 확대</button>
+            <button type="button" class="btn-outline btn-outline--sm" data-zoom-plan="before">기존 평면도 확대</button>
+          </div>
+        </div>
+        <ul class="plan-highlights reveal">
+          <li><span>01</span> 간이 현관 신설 (발판 타일·목재 신발장)</li>
+          <li><span>02</span> 주방 수납장 및 벽 타일 추가</li>
+          <li><span>03</span> 입식 다목적 테이블·TV장·수납형 침대 재배치</li>
+          <li><span>04</span> 옥상 캠핑 휴식존·추가 텃밭·원예 수납장 구성</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="spaces" class="section spaces-section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header"><span class="coral-dot" aria-hidden="true"></span><h2 class="section-title">BEFORE &amp; AFTER</h2><p class="section-sub">촬영 구도가 유사한 사진은 좌우 슬라이더로, 구도가 다른 사진은 나란히 배치했습니다</p></div>
+          <div class="filter-bar" id="spaceFilters" role="tablist">
+            <button type="button" class="filter-btn active" data-space="all">전체</button>
+            <button type="button" class="filter-btn" data-space="entrance">현관</button>
+            <button type="button" class="filter-btn" data-space="kitchen">주방</button>
+            <button type="button" class="filter-btn" data-space="living">거실</button>
+            <button type="button" class="filter-btn" data-space="rooftop">옥상</button>
+          </div>
+        </div>
+        <div class="spaces-container" id="spacesContainer" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><p class="footer-title">RE:COLOR<span class="coral-dot coral-dot--sm"></span></p><p class="footer-sub">다시, 나의 색을 채우다</p></div>
+      <div class="footer-info"><p>주거환경 개선 봉사 프로젝트 온라인 전시 · 4조 RE:COLOR</p><p class="footer-privacy">공개 전시의 개인정보 보호를 위해 어르신의 실명 및 개인정보는 노출하지 않으며, 원본 발표 PDF는 공개 웹 경로에 포함하지 않습니다.</p></div>
+      <a href="#home" class="back-to-top">TOP ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="furnitureModal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-dialog--furn">
+      <button type="button" class="modal-close" data-close-modal>×</button>
+      <div class="furn-modal-body">
+        <div class="furn-modal-media"><img id="furnModalImg" src="" alt="" /></div>
+        <div class="furn-modal-info">
+          <p class="furn-modal-meta"><span id="furnModalNum"></span> · <span id="furnModalZone"></span></p>
+          <h3 id="furnModalTitle"></h3><p id="furnModalDesc" class="furn-modal-desc"></p>
+          <div class="furn-modal-nav"><button type="button" class="btn-outline btn-outline--sm" id="furnPrevBtn">← 이전</button><button type="button" class="btn-outline btn-outline--sm" id="furnNextBtn">다음 →</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="planModal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-dialog--plan">
+      <div class="plan-modal-toolbar">
+        <div class="plan-modal-titles"><h3 id="planModalTitle">수정 후 평면도</h3><span class="plan-modal-hint">드래그하여 이동 · 마우스 휠로 확대/축소</span></div>
+        <div class="plan-modal-controls">
+          <div class="plan-switch-inline"><button type="button" class="ctrl-btn" id="planModalBeforeBtn">기존</button><button type="button" class="ctrl-btn active" id="planModalAfterBtn">수정 후</button></div>
+          <div class="zoom-controls"><button type="button" class="ctrl-btn" id="zoomOutBtn">−</button><span class="zoom-level" id="zoomLevel">100%</span><button type="button" class="ctrl-btn" id="zoomInBtn">+</button><button type="button" class="ctrl-btn" id="zoomResetBtn">초기화</button></div>
+          <button type="button" class="modal-close modal-close--inline" data-close-modal>×</button>
+        </div>
+      </div>
+      <div class="plan-viewport" id="planViewport"><img id="planModalImg" src="assets/images/plans/plan-after.png" alt="확대된 평면도" draggable="false" /></div>
+    </div>
+  </div>
+
+  <div class="modal" id="photoModal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-dialog--photo">
+      <button type="button" class="modal-close" data-close-modal>×</button>
+      <img id="photoModalImg" src="" alt="" /><p id="photoModalTitle" class="photo-modal-caption"></p>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
